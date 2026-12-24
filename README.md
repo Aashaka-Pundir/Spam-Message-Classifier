@@ -26,12 +26,11 @@ The goal is to build a smart, explainable, and user-friendly spam detection plat
 
 ## 🖥️ Application Preview
 
+<img width="1225" height="615" alt="{E6C0F9A3-05AD-4CCD-A75D-EA9AE5CFBA79}" src="https://github.com/user-attachments/assets/72e7e519-ef95-4662-9cf2-6868c901373b" />
+<img width="910" height="812" alt="{E99FAE4D-3FF9-422F-931C-CF7BED419734}" src="https://github.com/user-attachments/assets/0c318e6c-2711-4cbc-a05b-4d180bb68f60" />
+<img width="915" height="761" alt="{7CE5E78E-8E0D-4629-90CF-EF64FE374370}" src="https://github.com/user-attachments/assets/b17d2215-bef0-427e-927c-3a0bccbeab63" />
 
 ><img width="813" height="845" alt="{A889D716-3947-4F7A-91F4-62001619925B}" src="https://github.com/user-attachments/assets/62429ab4-ca70-47c6-9bc3-e92991c02891" />
-
-><img width="1532" height="800" alt="{F099611F-F32B-499B-B164-A67945B1053C}" src="https://github.com/user-attachments/assets/8c540f83-756e-4064-9d9d-2c3bc2d35f22" />
-
-><img width="916" height="690" alt="{43A7953A-9235-4B57-803D-6527C1C92DD8}" src="https://github.com/user-attachments/assets/1e40cef5-51e2-4958-8924-a51da7293dcf" />
 
 ## ⚙️ How It Works
 
