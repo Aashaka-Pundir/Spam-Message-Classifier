@@ -1,19 +1,5 @@
 # Spam-Message-Classifier
 # 🛡️ Spam Message Classifier
-### AI-Powered Intelligent Spam & Phishing Detection System
-
-<p align="center">
-  <img src="https://img.shields.io/badge/Python-3.10+-blue?logo=python&logoColor=white" />
-  <img src="https://img.shields.io/badge/Machine%20Learning-NLP-orange" />
-  <img src="https://img.shields.io/badge/Scikit--Learn-ML-yellow?logo=scikitlearn" />
-  <img src="https://img.shields.io/badge/Status-In%20Development-blue" />
-  <img src="https://img.shields.io/badge/License-MIT-green" />
-</p>
-
-<p align="center">
-  <b>Think Before You Click. Detect Before You Trust.</b>
-</p>
-
 ---
 
 ## 🚀 Overview
@@ -40,15 +26,12 @@ The goal is to build a smart, explainable, and user-friendly spam detection plat
 
 ## 🖥️ Application Preview
 
-> Add your actual application screenshots here after building the frontend.
 
-| Dashboard | Message Analysis |
-|---|---|
-| ![Dashboard](screenshots/dashboard.png) | ![Classifier](screenshots/classifier.png) |
+><img width="813" height="845" alt="{A889D716-3947-4F7A-91F4-62001619925B}" src="https://github.com/user-attachments/assets/62429ab4-ca70-47c6-9bc3-e92991c02891" />
 
-| Model Performance | Explainable AI |
-|---|---|
-| ![Performance](screenshots/performance.png) | ![Explainability](screenshots/explainability.png) |
+><img width="1532" height="800" alt="{F099611F-F32B-499B-B164-A67945B1053C}" src="https://github.com/user-attachments/assets/8c540f83-756e-4064-9d9d-2c3bc2d35f22" />
+
+><img width="916" height="690" alt="{43A7953A-9235-4B57-803D-6527C1C92DD8}" src="https://github.com/user-attachments/assets/1e40cef5-51e2-4958-8924-a51da7293dcf" />
 
 ## ⚙️ How It Works
 
@@ -226,36 +209,6 @@ npm install
 npm run dev
 ```
 
-*Commands may need adjustment to match the final implemented folder structure.*
-
-## 🧪 Example Prediction
-
-**Input Message:**
-
-```text
-Congratulations! You have won a free
-gift voucher. Click here to claim now!
-```
-
-**Expected Output (illustrative):**
-
-```text
-Classification: SPAM
-
-Risk Level: HIGH
-Risk Score: 92/100
-
-Suspicious Indicators:
-- Congratulations
-- Free gift voucher
-- Claim now
-- Suspicious URL
-
-Recommendation:
-Avoid clicking unknown links.
-```
-
-*This is an illustrative example, not a measured model prediction.*
 
 ## 🔮 Future Enhancements
 
@@ -280,29 +233,3 @@ This project focuses on exploring practical applications of:
 - Full-stack ML application development.
 - Cybersecurity and phishing detection.
 
-## 🤝 Contributing
-
-Contributions, suggestions, and improvements are welcome!
-
-1. Fork the repository.
-2. Create a feature branch.
-3. Commit your changes.
-4. Submit a Pull Request.
-
-## 👩‍💻 Author
-
-**Aashaka Pundir**
-
-B.Tech Computer Science & Engineering
-
-Interested in Machine Learning, Artificial Intelligence, and Software Development.
-
-<p align="center">
-  ⭐ If you find this project interesting, consider giving it a star!
-</p>
-
----
-
-<p align="center">
-  <b>Making digital communication smarter and safer with AI. 🛡️</b>
-</p>
